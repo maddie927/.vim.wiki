@@ -1,6 +1,6 @@
 vim or neovim?
 ---------------------------------------
-`neovim` is very stable now and I don't have problems with any of the plugins in this repo.  It's also got some awesome new stuff like `:terminal`.  Give it a try unless something prevents you.  It's also a better community (one guy controls the old `vim` repo, and it's still got hacks in it for CPUs that don't exist anymore!
+[neovim](https://github.com/neovim/neovim) is very stable now and I don't have problems with any of the plugins in this repo.  It's also got some awesome new stuff like `:terminal`.  Give it a try unless something prevents you.  It's also a better community (one guy controls the old `vim` repo, and it's still got hacks in it for CPUs that don't exist anymore!
 
 
 plugin manager?
