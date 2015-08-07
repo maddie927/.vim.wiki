@@ -11,3 +11,8 @@ This repo uses [Plug](https://github.com/junegunn/vim-plug).  It's new and cool,
 do I have to actually use a terminal-based editor?
 ---------------------------------------
 Nope!  I've grown to love it and it's definitely the most configurable, but there are lots of other options out there that still let you use Vim's excellent modal editing.  Most popular text editors and IDEs have Vim plugins.  Some aren't that great though, so don't always expect all the cool Vim tricks to work or your config files to be respected.
+
+
+what's this `<leader>` thing in the [README](https://github.com/spicydonuts/.vim#vim)?
+---------------------------------------
+The `<leader>` key in Vim refers to whatever key is bound to it in `.vimrc`, for example: `let mapleader = ";"`.  It's mapped to `\` by default, but that's hard to reach.  The leader key can be used to create all sorts of useful shortcuts, like the ones listed at the top of the [README](https://github.com/spicydonuts/.vim#vim), or anything else you do a lot and want to automate.  It's generally recommended that you don't mess with shortcuts not prefixed with the leader key, so other versions of Vim are still usable for you.  Think of it as a place to put your own personal productivity tools that keeps the rest of Vim clean!
