@@ -76,6 +76,8 @@ P       : paste before cursor
 d       : yank and delete
 c       : yank and delete and enter insert mode
 :reg    : show register contents
+yip     : yank word under cursor
+viwp    : replace word currently under cursor with word in buffer
 ```
 
 
